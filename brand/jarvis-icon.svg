@@ -1,0 +1,1329 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="180.622mm" height="180.622mm"
+ viewBox="0 0 512 512"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
+<title>jarvis</title>
+<desc>jarvis personal intelligence system</desc>
+<defs>
+<radialGradient gradientUnits="userSpaceOnUse" cx="0" cy="0" r="255" fx="0" fy="0" id="gradient1">
+    <stop offset="0" stop-color="#0b1d33" stop-opacity="1" />
+    <stop offset="0.55" stop-color="#071426" stop-opacity="1" />
+    <stop offset="1" stop-color="#030712" stop-opacity="1" />
+</radialGradient>
+<radialGradient gradientUnits="userSpaceOnUse" cx="111.762" cy="-124.124" r="15.912" fx="111.762" fy="-124.124" id="gradient2">
+    <stop offset="0" stop-color="#36d9ff" stop-opacity="0.427497" />
+    <stop offset="0.02" stop-color="#35dbff" stop-opacity="0.415686" />
+    <stop offset="0.04" stop-color="#36daff" stop-opacity="0.407843" />
+    <stop offset="0.06" stop-color="#35daff" stop-opacity="0.4" />
+    <stop offset="0.08" stop-color="#36d9ff" stop-opacity="0.392157" />
+    <stop offset="0.1" stop-color="#34d8ff" stop-opacity="0.384314" />
+    <stop offset="0.12" stop-color="#35daff" stop-opacity="0.376471" />
+    <stop offset="0.14" stop-color="#34d9ff" stop-opacity="0.368627" />
+    <stop offset="0.16" stop-color="#35dbff" stop-opacity="0.356863" />
+    <stop offset="0.18" stop-color="#34daff" stop-opacity="0.34902" />
+    <stop offset="0.2" stop-color="#35d9ff" stop-opacity="0.341176" />
+    <stop offset="0.22" stop-color="#33d8ff" stop-opacity="0.333333" />
+    <stop offset="0.24" stop-color="#34d7ff" stop-opacity="0.32549" />
+    <stop offset="0.26" stop-color="#36dcff" stop-opacity="0.313726" />
+    <stop offset="0.28" stop-color="#34dbff" stop-opacity="0.305882" />
+    <stop offset="0.3" stop-color="#36daff" stop-opacity="0.298039" />
+    <stop offset="0.32" stop-color="#34d9ff" stop-opacity="0.290196" />
+    <stop offset="0.34" stop-color="#36dbff" stop-opacity="0.278431" />
+    <stop offset="0.36" stop-color="#34daff" stop-opacity="0.270588" />
+    <stop offset="0.38" stop-color="#35d9ff" stop-opacity="0.262745" />
+    <stop offset="0.4" stop-color="#33d8ff" stop-opacity="0.254902" />
+    <stop offset="0.42" stop-color="#35dbff" stop-opacity="0.247059" />
+    <stop offset="0.44" stop-color="#32d9ff" stop-opacity="0.239216" />
+    <stop offset="0.46" stop-color="#34d8ff" stop-opacity="0.231373" />
+    <stop offset="0.48" stop-color="#36d7ff" stop-opacity="0.223529" />
+    <stop offset="0.5" stop-color="#34d9ff" stop-opacity="0.211765" />
+    <stop offset="0.52" stop-color="#36d8ff" stop-opacity="0.203922" />
+    <stop offset="0.54" stop-color="#33d6ff" stop-opacity="0.196078" />
+    <stop offset="0.56" stop-color="#35daff" stop-opacity="0.188235" />
+    <stop offset="0.58" stop-color="#33ddff" stop-opacity="0.176471" />
+    <stop offset="0.6" stop-color="#35dbff" stop-opacity="0.168627" />
+    <stop offset="0.62" stop-color="#32daff" stop-opacity="0.160784" />
+    <stop offset="0.64" stop-color="#34d8ff" stop-opacity="0.152941" />
+    <stop offset="0.66" stop-color="#30d6ff" stop-opacity="0.145098" />
+    <stop offset="0.68" stop-color="#35daff" stop-opacity="0.133333" />
+    <stop offset="0.7" stop-color="#30d7ff" stop-opacity="0.12549" />
+    <stop offset="0.72" stop-color="#33ddff" stop-opacity="0.117647" />
+    <stop offset="0.74" stop-color="#37dbff" stop-opacity="0.109804" />
+    <stop offset="0.76" stop-color="#31d8ff" stop-opacity="0.101961" />
+    <stop offset="0.78" stop-color="#35d5ff" stop-opacity="0.0941176" />
+    <stop offset="0.8" stop-color="#2ed1ff" stop-opacity="0.0862745" />
+    <stop offset="0.82" stop-color="#33d9ff" stop-opacity="0.0784314" />
+    <stop offset="0.84" stop-color="#2dd2ff" stop-opacity="0.0666667" />
+    <stop offset="0.86" stop-color="#33ddff" stop-opacity="0.0588235" />
+    <stop offset="0.88" stop-color="#27d8ff" stop-opacity="0.0509804" />
+    <stop offset="0.9" stop-color="#2ed1ff" stop-opacity="0.0431373" />
+    <stop offset="0.92" stop-color="#20dfff" stop-opacity="0.0313726" />
+    <stop offset="0.94" stop-color="#2bd5ff" stop-opacity="0.0235294" />
+    <stop offset="0.96" stop-color="#00bfff" stop-opacity="0.0156863" />
+    <stop offset="0.98" stop-color="#00ffff" stop-opacity="0.00784314" />
+    <stop offset="1" stop-color="#36d9ff" stop-opacity="0" />
+</radialGradient>
+<radialGradient gradientUnits="userSpaceOnUse" cx="163.956" cy="31.8699" r="15.912" fx="163.956" fy="31.8699" id="gradient3">
+    <stop offset="0" stop-color="#36d9ff" stop-opacity="0.352682" />
+    <stop offset="0.02" stop-color="#34d9ff" stop-opacity="0.345098" />
+    <stop offset="0.04" stop-color="#35d8ff" stop-opacity="0.337255" />
+    <stop offset="0.06" stop-color="#34dbff" stop-opacity="0.329412" />
+    <stop offset="0.08" stop-color="#35daff" stop-opacity="0.321569" />
+    <stop offset="0.1" stop-color="#36d9ff" stop-opacity="0.317647" />
+    <stop offset="0.12" stop-color="#34d8ff" stop-opacity="0.309804" />
+    <stop offset="0.14" stop-color="#35dbff" stop-opacity="0.301961" />
+    <stop offset="0.16" stop-color="#36daff" stop-opacity="0.294118" />
+    <stop offset="0.18" stop-color="#34dcff" stop-opacity="0.286275" />
+    <stop offset="0.2" stop-color="#35d8ff" stop-opacity="0.282353" />
+    <stop offset="0.22" stop-color="#33dbff" stop-opacity="0.27451" />
+    <stop offset="0.24" stop-color="#35daff" stop-opacity="0.266667" />
+    <stop offset="0.26" stop-color="#36dcff" stop-opacity="0.258824" />
+    <stop offset="0.28" stop-color="#33d8ff" stop-opacity="0.254902" />
+    <stop offset="0.3" stop-color="#35dbff" stop-opacity="0.247059" />
+    <stop offset="0.32" stop-color="#32d9ff" stop-opacity="0.239216" />
+    <stop offset="0.34" stop-color="#34d8ff" stop-opacity="0.231373" />
+    <stop offset="0.36" stop-color="#36dbff" stop-opacity="0.223529" />
+    <stop offset="0.38" stop-color="#33daff" stop-opacity="0.215686" />
+    <stop offset="0.4" stop-color="#34d9ff" stop-opacity="0.211765" />
+    <stop offset="0.42" stop-color="#36d8ff" stop-opacity="0.203922" />
+    <stop offset="0.44" stop-color="#33dbff" stop-opacity="0.196078" />
+    <stop offset="0.46" stop-color="#35daff" stop-opacity="0.188235" />
+    <stop offset="0.48" stop-color="#31d9ff" stop-opacity="0.184314" />
+    <stop offset="0.5" stop-color="#33d7ff" stop-opacity="0.176471" />
+    <stop offset="0.52" stop-color="#35d5ff" stop-opacity="0.168627" />
+    <stop offset="0.54" stop-color="#32daff" stop-opacity="0.160784" />
+    <stop offset="0.56" stop-color="#34d8ff" stop-opacity="0.152941" />
+    <stop offset="0.58" stop-color="#37ddff" stop-opacity="0.145098" />
+    <stop offset="0.6" stop-color="#32d5ff" stop-opacity="0.141176" />
+    <stop offset="0.62" stop-color="#35daff" stop-opacity="0.133333" />
+    <stop offset="0.64" stop-color="#30d7ff" stop-opacity="0.12549" />
+    <stop offset="0.66" stop-color="#33ddff" stop-opacity="0.117647" />
+    <stop offset="0.68" stop-color="#37dbff" stop-opacity="0.109804" />
+    <stop offset="0.7" stop-color="#2fd9ff" stop-opacity="0.105882" />
+    <stop offset="0.72" stop-color="#33d6ff" stop-opacity="0.0980392" />
+    <stop offset="0.74" stop-color="#2cdeff" stop-opacity="0.0901961" />
+    <stop offset="0.76" stop-color="#31dbff" stop-opacity="0.0823529" />
+    <stop offset="0.78" stop-color="#33d9ff" stop-opacity="0.0784314" />
+    <stop offset="0.8" stop-color="#2bd5ff" stop-opacity="0.0705882" />
+    <stop offset="0.82" stop-color="#30dfff" stop-opacity="0.0627451" />
+    <stop offset="0.84" stop-color="#37dbff" stop-opacity="0.054902" />
+    <stop offset="0.86" stop-color="#2bd5ff" stop-opacity="0.0470588" />
+    <stop offset="0.88" stop-color="#33e6ff" stop-opacity="0.0392157" />
+    <stop offset="0.9" stop-color="#1cc6ff" stop-opacity="0.0352941" />
+    <stop offset="0.92" stop-color="#24dbff" stop-opacity="0.027451" />
+    <stop offset="0.94" stop-color="#33ccff" stop-opacity="0.0196078" />
+    <stop offset="0.96" stop-color="#00ffff" stop-opacity="0.0117647" />
+    <stop offset="0.98" stop-color="#0080ff" stop-opacity="0.00784314" />
+    <stop offset="1" stop-color="#36d9ff" stop-opacity="0" />
+</radialGradient>
+<radialGradient gradientUnits="userSpaceOnUse" cx="48.8334" cy="159.727" r="15.912" fx="48.8334" fy="159.727" id="gradient4">
+    <stop offset="0" stop-color="#36d9ff" stop-opacity="0.203067" />
+    <stop offset="0.02" stop-color="#33dbff" stop-opacity="0.196078" />
+    <stop offset="0.04" stop-color="#34dbff" stop-opacity="0.192157" />
+    <stop offset="0.06" stop-color="#35daff" stop-opacity="0.188235" />
+    <stop offset="0.08" stop-color="#36d9ff" stop-opacity="0.184314" />
+    <stop offset="0.1" stop-color="#32d8ff" stop-opacity="0.180392" />
+    <stop offset="0.12" stop-color="#33d7ff" stop-opacity="0.176471" />
+    <stop offset="0.14" stop-color="#34d6ff" stop-opacity="0.172549" />
+    <stop offset="0.16" stop-color="#35dbff" stop-opacity="0.168627" />
+    <stop offset="0.18" stop-color="#37dbff" stop-opacity="0.164706" />
+    <stop offset="0.2" stop-color="#32daff" stop-opacity="0.160784" />
+    <stop offset="0.22" stop-color="#33d9ff" stop-opacity="0.156863" />
+    <stop offset="0.24" stop-color="#34d8ff" stop-opacity="0.152941" />
+    <stop offset="0.26" stop-color="#36d7ff" stop-opacity="0.14902" />
+    <stop offset="0.28" stop-color="#30d6ff" stop-opacity="0.145098" />
+    <stop offset="0.3" stop-color="#32d5ff" stop-opacity="0.141176" />
+    <stop offset="0.32" stop-color="#33dbff" stop-opacity="0.137255" />
+    <stop offset="0.34" stop-color="#35daff" stop-opacity="0.133333" />
+    <stop offset="0.36" stop-color="#36d8ff" stop-opacity="0.129412" />
+    <stop offset="0.38" stop-color="#30d7ff" stop-opacity="0.12549" />
+    <stop offset="0.4" stop-color="#31d6ff" stop-opacity="0.121569" />
+    <stop offset="0.42" stop-color="#33d5ff" stop-opacity="0.117647" />
+    <stop offset="0.44" stop-color="#35d3ff" stop-opacity="0.113725" />
+    <stop offset="0.46" stop-color="#2ed1ff" stop-opacity="0.109804" />
+    <stop offset="0.48" stop-color="#2fd9ff" stop-opacity="0.105882" />
+    <stop offset="0.5" stop-color="#31d8ff" stop-opacity="0.101961" />
+    <stop offset="0.52" stop-color="#35dfff" stop-opacity="0.0941176" />
+    <stop offset="0.54" stop-color="#37deff" stop-opacity="0.0901961" />
+    <stop offset="0.56" stop-color="#2edcff" stop-opacity="0.0862745" />
+    <stop offset="0.58" stop-color="#31dbff" stop-opacity="0.0823529" />
+    <stop offset="0.6" stop-color="#33d9ff" stop-opacity="0.0784314" />
+    <stop offset="0.62" stop-color="#36d7ff" stop-opacity="0.0745098" />
+    <stop offset="0.64" stop-color="#2bd5ff" stop-opacity="0.0705882" />
+    <stop offset="0.66" stop-color="#2de1ff" stop-opacity="0.0666667" />
+    <stop offset="0.68" stop-color="#30dfff" stop-opacity="0.0627451" />
+    <stop offset="0.7" stop-color="#33ddff" stop-opacity="0.0588235" />
+    <stop offset="0.72" stop-color="#37dbff" stop-opacity="0.054902" />
+    <stop offset="0.74" stop-color="#27d8ff" stop-opacity="0.0509804" />
+    <stop offset="0.76" stop-color="#2bd5ff" stop-opacity="0.0470588" />
+    <stop offset="0.78" stop-color="#2ed1ff" stop-opacity="0.0431373" />
+    <stop offset="0.8" stop-color="#33ccff" stop-opacity="0.0392157" />
+    <stop offset="0.82" stop-color="#39e3ff" stop-opacity="0.0352941" />
+    <stop offset="0.84" stop-color="#20dfff" stop-opacity="0.0313726" />
+    <stop offset="0.86" stop-color="#24dbff" stop-opacity="0.027451" />
+    <stop offset="0.88" stop-color="#2bd5ff" stop-opacity="0.0235294" />
+    <stop offset="0.9" stop-color="#33ccff" stop-opacity="0.0196078" />
+    <stop offset="0.92" stop-color="#00bfff" stop-opacity="0.0156863" />
+    <stop offset="0.94" stop-color="#00aaff" stop-opacity="0.0117647" />
+    <stop offset="0.96" stop-color="#0080ff" stop-opacity="0.00784314" />
+    <stop offset="0.98" stop-color="#00ffff" stop-opacity="0.00392157" />
+    <stop offset="1" stop-color="#36d9ff" stop-opacity="0" />
+</radialGradient>
+<radialGradient gradientUnits="userSpaceOnUse" cx="-107.362" cy="127.949" r="15.912" fx="-107.362" fy="127.949" id="gradient5">
+    <stop offset="0" stop-color="#36d9ff" stop-opacity="0.128252" />
+    <stop offset="0.02" stop-color="#30d7ff" stop-opacity="0.12549" />
+    <stop offset="0.04" stop-color="#31d6ff" stop-opacity="0.121569" />
+    <stop offset="0.06" stop-color="#31d6ff" stop-opacity="0.121569" />
+    <stop offset="0.08" stop-color="#33d5ff" stop-opacity="0.117647" />
+    <stop offset="0.1" stop-color="#35dcff" stop-opacity="0.113725" />
+    <stop offset="0.12" stop-color="#35d3ff" stop-opacity="0.113725" />
+    <stop offset="0.14" stop-color="#37dbff" stop-opacity="0.109804" />
+    <stop offset="0.16" stop-color="#2fd9ff" stop-opacity="0.105882" />
+    <stop offset="0.18" stop-color="#2fd0ff" stop-opacity="0.105882" />
+    <stop offset="0.2" stop-color="#31d8ff" stop-opacity="0.101961" />
+    <stop offset="0.22" stop-color="#33d6ff" stop-opacity="0.0980392" />
+    <stop offset="0.24" stop-color="#33d6ff" stop-opacity="0.0980392" />
+    <stop offset="0.26" stop-color="#35d5ff" stop-opacity="0.0941176" />
+    <stop offset="0.28" stop-color="#37deff" stop-opacity="0.0901961" />
+    <stop offset="0.3" stop-color="#2cd3ff" stop-opacity="0.0901961" />
+    <stop offset="0.32" stop-color="#2edcff" stop-opacity="0.0862745" />
+    <stop offset="0.34" stop-color="#31dbff" stop-opacity="0.0823529" />
+    <stop offset="0.36" stop-color="#31ceff" stop-opacity="0.0823529" />
+    <stop offset="0.38" stop-color="#33d9ff" stop-opacity="0.0784314" />
+    <stop offset="0.4" stop-color="#36d7ff" stop-opacity="0.0745098" />
+    <stop offset="0.42" stop-color="#36d7ff" stop-opacity="0.0745098" />
+    <stop offset="0.44" stop-color="#2bd5ff" stop-opacity="0.0705882" />
+    <stop offset="0.46" stop-color="#2de1ff" stop-opacity="0.0666667" />
+    <stop offset="0.48" stop-color="#2dd2ff" stop-opacity="0.0666667" />
+    <stop offset="0.5" stop-color="#30dfff" stop-opacity="0.0627451" />
+    <stop offset="0.52" stop-color="#33ddff" stop-opacity="0.0588235" />
+    <stop offset="0.54" stop-color="#33ccff" stop-opacity="0.0588235" />
+    <stop offset="0.56" stop-color="#37dbff" stop-opacity="0.054902" />
+    <stop offset="0.58" stop-color="#27d8ff" stop-opacity="0.0509804" />
+    <stop offset="0.6" stop-color="#27d8ff" stop-opacity="0.0509804" />
+    <stop offset="0.62" stop-color="#2bd5ff" stop-opacity="0.0470588" />
+    <stop offset="0.64" stop-color="#2ee8ff" stop-opacity="0.0431373" />
+    <stop offset="0.66" stop-color="#2ed1ff" stop-opacity="0.0431373" />
+    <stop offset="0.68" stop-color="#33ccff" stop-opacity="0.0392157" />
+    <stop offset="0.7" stop-color="#39e3ff" stop-opacity="0.0352941" />
+    <stop offset="0.72" stop-color="#1cc6ff" stop-opacity="0.0352941" />
+    <stop offset="0.74" stop-color="#20dfff" stop-opacity="0.0313726" />
+    <stop offset="0.76" stop-color="#24dbff" stop-opacity="0.027451" />
+    <stop offset="0.78" stop-color="#24dbff" stop-opacity="0.027451" />
+    <stop offset="0.8" stop-color="#2bd5ff" stop-opacity="0.0235294" />
+    <stop offset="0.82" stop-color="#2bd5ff" stop-opacity="0.0235294" />
+    <stop offset="0.84" stop-color="#33ccff" stop-opacity="0.0196078" />
+    <stop offset="0.86" stop-color="#00bfff" stop-opacity="0.0156863" />
+    <stop offset="0.88" stop-color="#00ffff" stop-opacity="0.0117647" />
+    <stop offset="0.9" stop-color="#00aaff" stop-opacity="0.0117647" />
+    <stop offset="0.92" stop-color="#00ffff" stop-opacity="0.00784314" />
+    <stop offset="0.94" stop-color="#0080ff" stop-opacity="0.00784314" />
+    <stop offset="0.96" stop-color="#00ffff" stop-opacity="0.00392157" />
+    <stop offset="0.98" stop-color="#000000" stop-opacity="0" />
+    <stop offset="1" stop-color="#36d9ff" stop-opacity="0" />
+</radialGradient>
+<radialGradient gradientUnits="userSpaceOnUse" cx="-163.375" cy="-34.7265" r="15.912" fx="-163.375" fy="-34.7265" id="gradient6">
+    <stop offset="0" stop-color="#36d9ff" stop-opacity="0.203067" />
+    <stop offset="0.02" stop-color="#33dbff" stop-opacity="0.196078" />
+    <stop offset="0.04" stop-color="#34dbff" stop-opacity="0.192157" />
+    <stop offset="0.06" stop-color="#35daff" stop-opacity="0.188235" />
+    <stop offset="0.08" stop-color="#36d9ff" stop-opacity="0.184314" />
+    <stop offset="0.1" stop-color="#32d8ff" stop-opacity="0.180392" />
+    <stop offset="0.12" stop-color="#33d7ff" stop-opacity="0.176471" />
+    <stop offset="0.14" stop-color="#34d6ff" stop-opacity="0.172549" />
+    <stop offset="0.16" stop-color="#35dbff" stop-opacity="0.168627" />
+    <stop offset="0.18" stop-color="#37dbff" stop-opacity="0.164706" />
+    <stop offset="0.2" stop-color="#32daff" stop-opacity="0.160784" />
+    <stop offset="0.22" stop-color="#33d9ff" stop-opacity="0.156863" />
+    <stop offset="0.24" stop-color="#34d8ff" stop-opacity="0.152941" />
+    <stop offset="0.26" stop-color="#36d7ff" stop-opacity="0.14902" />
+    <stop offset="0.28" stop-color="#30d6ff" stop-opacity="0.145098" />
+    <stop offset="0.3" stop-color="#32d5ff" stop-opacity="0.141176" />
+    <stop offset="0.32" stop-color="#33dbff" stop-opacity="0.137255" />
+    <stop offset="0.34" stop-color="#35daff" stop-opacity="0.133333" />
+    <stop offset="0.36" stop-color="#36d8ff" stop-opacity="0.129412" />
+    <stop offset="0.38" stop-color="#30d7ff" stop-opacity="0.12549" />
+    <stop offset="0.4" stop-color="#31d6ff" stop-opacity="0.121569" />
+    <stop offset="0.42" stop-color="#33d5ff" stop-opacity="0.117647" />
+    <stop offset="0.44" stop-color="#35d3ff" stop-opacity="0.113725" />
+    <stop offset="0.46" stop-color="#2ed1ff" stop-opacity="0.109804" />
+    <stop offset="0.48" stop-color="#2fd9ff" stop-opacity="0.105882" />
+    <stop offset="0.5" stop-color="#31d8ff" stop-opacity="0.101961" />
+    <stop offset="0.52" stop-color="#35dfff" stop-opacity="0.0941176" />
+    <stop offset="0.54" stop-color="#37deff" stop-opacity="0.0901961" />
+    <stop offset="0.56" stop-color="#2edcff" stop-opacity="0.0862745" />
+    <stop offset="0.58" stop-color="#31dbff" stop-opacity="0.0823529" />
+    <stop offset="0.6" stop-color="#33d9ff" stop-opacity="0.0784314" />
+    <stop offset="0.62" stop-color="#36d7ff" stop-opacity="0.0745098" />
+    <stop offset="0.64" stop-color="#2bd5ff" stop-opacity="0.0705882" />
+    <stop offset="0.66" stop-color="#2de1ff" stop-opacity="0.0666667" />
+    <stop offset="0.68" stop-color="#30dfff" stop-opacity="0.0627451" />
+    <stop offset="0.7" stop-color="#33ddff" stop-opacity="0.0588235" />
+    <stop offset="0.72" stop-color="#37dbff" stop-opacity="0.054902" />
+    <stop offset="0.74" stop-color="#27d8ff" stop-opacity="0.0509804" />
+    <stop offset="0.76" stop-color="#2bd5ff" stop-opacity="0.0470588" />
+    <stop offset="0.78" stop-color="#2ed1ff" stop-opacity="0.0431373" />
+    <stop offset="0.8" stop-color="#33ccff" stop-opacity="0.0392157" />
+    <stop offset="0.82" stop-color="#39e3ff" stop-opacity="0.0352941" />
+    <stop offset="0.84" stop-color="#20dfff" stop-opacity="0.0313726" />
+    <stop offset="0.86" stop-color="#24dbff" stop-opacity="0.027451" />
+    <stop offset="0.88" stop-color="#2bd5ff" stop-opacity="0.0235294" />
+    <stop offset="0.9" stop-color="#33ccff" stop-opacity="0.0196078" />
+    <stop offset="0.92" stop-color="#00bfff" stop-opacity="0.0156863" />
+    <stop offset="0.94" stop-color="#00aaff" stop-opacity="0.0117647" />
+    <stop offset="0.96" stop-color="#0080ff" stop-opacity="0.00784314" />
+    <stop offset="0.98" stop-color="#00ffff" stop-opacity="0.00392157" />
+    <stop offset="1" stop-color="#36d9ff" stop-opacity="0" />
+</radialGradient>
+<radialGradient gradientUnits="userSpaceOnUse" cx="-57.1259" cy="-156.952" r="15.912" fx="-57.1259" fy="-156.952" id="gradient7">
+    <stop offset="0" stop-color="#36d9ff" stop-opacity="0.352682" />
+    <stop offset="0.02" stop-color="#34d9ff" stop-opacity="0.345098" />
+    <stop offset="0.04" stop-color="#35d8ff" stop-opacity="0.337255" />
+    <stop offset="0.06" stop-color="#34dbff" stop-opacity="0.329412" />
+    <stop offset="0.08" stop-color="#35daff" stop-opacity="0.321569" />
+    <stop offset="0.1" stop-color="#36d9ff" stop-opacity="0.317647" />
+    <stop offset="0.12" stop-color="#34d8ff" stop-opacity="0.309804" />
+    <stop offset="0.14" stop-color="#35dbff" stop-opacity="0.301961" />
+    <stop offset="0.16" stop-color="#36daff" stop-opacity="0.294118" />
+    <stop offset="0.18" stop-color="#34dcff" stop-opacity="0.286275" />
+    <stop offset="0.2" stop-color="#35d8ff" stop-opacity="0.282353" />
+    <stop offset="0.22" stop-color="#33dbff" stop-opacity="0.27451" />
+    <stop offset="0.24" stop-color="#35daff" stop-opacity="0.266667" />
+    <stop offset="0.26" stop-color="#36dcff" stop-opacity="0.258824" />
+    <stop offset="0.28" stop-color="#33d8ff" stop-opacity="0.254902" />
+    <stop offset="0.3" stop-color="#35dbff" stop-opacity="0.247059" />
+    <stop offset="0.32" stop-color="#32d9ff" stop-opacity="0.239216" />
+    <stop offset="0.34" stop-color="#34d8ff" stop-opacity="0.231373" />
+    <stop offset="0.36" stop-color="#36dbff" stop-opacity="0.223529" />
+    <stop offset="0.38" stop-color="#33daff" stop-opacity="0.215686" />
+    <stop offset="0.4" stop-color="#34d9ff" stop-opacity="0.211765" />
+    <stop offset="0.42" stop-color="#36d8ff" stop-opacity="0.203922" />
+    <stop offset="0.44" stop-color="#33dbff" stop-opacity="0.196078" />
+    <stop offset="0.46" stop-color="#35daff" stop-opacity="0.188235" />
+    <stop offset="0.48" stop-color="#31d9ff" stop-opacity="0.184314" />
+    <stop offset="0.5" stop-color="#33d7ff" stop-opacity="0.176471" />
+    <stop offset="0.52" stop-color="#35d5ff" stop-opacity="0.168627" />
+    <stop offset="0.54" stop-color="#32daff" stop-opacity="0.160784" />
+    <stop offset="0.56" stop-color="#34d8ff" stop-opacity="0.152941" />
+    <stop offset="0.58" stop-color="#37ddff" stop-opacity="0.145098" />
+    <stop offset="0.6" stop-color="#32d5ff" stop-opacity="0.141176" />
+    <stop offset="0.62" stop-color="#35daff" stop-opacity="0.133333" />
+    <stop offset="0.64" stop-color="#30d7ff" stop-opacity="0.12549" />
+    <stop offset="0.66" stop-color="#33ddff" stop-opacity="0.117647" />
+    <stop offset="0.68" stop-color="#37dbff" stop-opacity="0.109804" />
+    <stop offset="0.7" stop-color="#2fd9ff" stop-opacity="0.105882" />
+    <stop offset="0.72" stop-color="#33d6ff" stop-opacity="0.0980392" />
+    <stop offset="0.74" stop-color="#2cdeff" stop-opacity="0.0901961" />
+    <stop offset="0.76" stop-color="#31dbff" stop-opacity="0.0823529" />
+    <stop offset="0.78" stop-color="#33d9ff" stop-opacity="0.0784314" />
+    <stop offset="0.8" stop-color="#2bd5ff" stop-opacity="0.0705882" />
+    <stop offset="0.82" stop-color="#30dfff" stop-opacity="0.0627451" />
+    <stop offset="0.84" stop-color="#37dbff" stop-opacity="0.054902" />
+    <stop offset="0.86" stop-color="#2bd5ff" stop-opacity="0.0470588" />
+    <stop offset="0.88" stop-color="#33e6ff" stop-opacity="0.0392157" />
+    <stop offset="0.9" stop-color="#1cc6ff" stop-opacity="0.0352941" />
+    <stop offset="0.92" stop-color="#24dbff" stop-opacity="0.027451" />
+    <stop offset="0.94" stop-color="#33ccff" stop-opacity="0.0196078" />
+    <stop offset="0.96" stop-color="#00ffff" stop-opacity="0.0117647" />
+    <stop offset="0.98" stop-color="#0080ff" stop-opacity="0.00784314" />
+    <stop offset="1" stop-color="#36d9ff" stop-opacity="0" />
+</radialGradient>
+<radialGradient gradientUnits="userSpaceOnUse" cx="0" cy="0" r="160.65" fx="0" fy="0" id="gradient8">
+    <stop offset="0" stop-color="#36d9ff" stop-opacity="0.360006" />
+    <stop offset="0.02" stop-color="#33d7ff" stop-opacity="0.352941" />
+    <stop offset="0.04" stop-color="#34d6ff" stop-opacity="0.345098" />
+    <stop offset="0.06" stop-color="#32d8ff" stop-opacity="0.337255" />
+    <stop offset="0.08" stop-color="#34d8ff" stop-opacity="0.329412" />
+    <stop offset="0.1" stop-color="#34d7ff" stop-opacity="0.32549" />
+    <stop offset="0.12" stop-color="#32d6ff" stop-opacity="0.317647" />
+    <stop offset="0.14" stop-color="#34d8ff" stop-opacity="0.309804" />
+    <stop offset="0.16" stop-color="#35d7ff" stop-opacity="0.301961" />
+    <stop offset="0.18" stop-color="#33d6ff" stop-opacity="0.294118" />
+    <stop offset="0.2" stop-color="#34d9ff" stop-opacity="0.286275" />
+    <stop offset="0.22" stop-color="#32d7ff" stop-opacity="0.278431" />
+    <stop offset="0.24" stop-color="#33d7ff" stop-opacity="0.27451" />
+    <stop offset="0.26" stop-color="#35d6ff" stop-opacity="0.266667" />
+    <stop offset="0.28" stop-color="#32d8ff" stop-opacity="0.258824" />
+    <stop offset="0.3" stop-color="#34d7ff" stop-opacity="0.25098" />
+    <stop offset="0.32" stop-color="#31daff" stop-opacity="0.243137" />
+    <stop offset="0.34" stop-color="#33d9ff" stop-opacity="0.235294" />
+    <stop offset="0.36" stop-color="#35d7ff" stop-opacity="0.227451" />
+    <stop offset="0.38" stop-color="#31d7ff" stop-opacity="0.223529" />
+    <stop offset="0.4" stop-color="#33d5ff" stop-opacity="0.215686" />
+    <stop offset="0.42" stop-color="#35d9ff" stop-opacity="0.207843" />
+    <stop offset="0.44" stop-color="#32d7ff" stop-opacity="0.2" />
+    <stop offset="0.46" stop-color="#34dbff" stop-opacity="0.192157" />
+    <stop offset="0.48" stop-color="#30d5ff" stop-opacity="0.188235" />
+    <stop offset="0.5" stop-color="#32d8ff" stop-opacity="0.180392" />
+    <stop offset="0.52" stop-color="#34d6ff" stop-opacity="0.172549" />
+    <stop offset="0.54" stop-color="#31d5ff" stop-opacity="0.164706" />
+    <stop offset="0.56" stop-color="#33d9ff" stop-opacity="0.156863" />
+    <stop offset="0.58" stop-color="#36d7ff" stop-opacity="0.14902" />
+    <stop offset="0.6" stop-color="#30d6ff" stop-opacity="0.145098" />
+    <stop offset="0.62" stop-color="#33d3ff" stop-opacity="0.137255" />
+    <stop offset="0.64" stop-color="#2ed8ff" stop-opacity="0.129412" />
+    <stop offset="0.66" stop-color="#31d6ff" stop-opacity="0.121569" />
+    <stop offset="0.68" stop-color="#35d3ff" stop-opacity="0.113725" />
+    <stop offset="0.7" stop-color="#2fd9ff" stop-opacity="0.105882" />
+    <stop offset="0.72" stop-color="#33d6ff" stop-opacity="0.0980392" />
+    <stop offset="0.74" stop-color="#2bd5ff" stop-opacity="0.0941176" />
+    <stop offset="0.76" stop-color="#2ed1ff" stop-opacity="0.0862745" />
+    <stop offset="0.78" stop-color="#33d9ff" stop-opacity="0.0784314" />
+    <stop offset="0.8" stop-color="#2bd5ff" stop-opacity="0.0705882" />
+    <stop offset="0.82" stop-color="#30dfff" stop-opacity="0.0627451" />
+    <stop offset="0.84" stop-color="#37dbff" stop-opacity="0.054902" />
+    <stop offset="0.86" stop-color="#2bd5ff" stop-opacity="0.0470588" />
+    <stop offset="0.88" stop-color="#2ed1ff" stop-opacity="0.0431373" />
+    <stop offset="0.9" stop-color="#1cc6ff" stop-opacity="0.0352941" />
+    <stop offset="0.92" stop-color="#24dbff" stop-opacity="0.027451" />
+    <stop offset="0.94" stop-color="#33ccff" stop-opacity="0.0196078" />
+    <stop offset="0.96" stop-color="#00ffff" stop-opacity="0.0117647" />
+    <stop offset="0.98" stop-color="#0080ff" stop-opacity="0.00784314" />
+    <stop offset="1" stop-color="#36d9ff" stop-opacity="0" />
+</radialGradient>
+<radialGradient gradientUnits="userSpaceOnUse" cx="0" cy="0" r="52.275" fx="0" fy="0" id="gradient9">
+    <stop offset="0" stop-color="#f2f8ff" stop-opacity="1" />
+    <stop offset="0.02" stop-color="#e9f6ff" stop-opacity="1" />
+    <stop offset="0.04" stop-color="#dff4ff" stop-opacity="1" />
+    <stop offset="0.06" stop-color="#d6f3ff" stop-opacity="1" />
+    <stop offset="0.08" stop-color="#ccf1ff" stop-opacity="1" />
+    <stop offset="0.1" stop-color="#c3f0ff" stop-opacity="1" />
+    <stop offset="0.12" stop-color="#baeeff" stop-opacity="1" />
+    <stop offset="0.14" stop-color="#b0edff" stop-opacity="1" />
+    <stop offset="0.16" stop-color="#a7ebff" stop-opacity="1" />
+    <stop offset="0.18" stop-color="#9deaff" stop-opacity="1" />
+    <stop offset="0.2" stop-color="#94e8ff" stop-opacity="1" />
+    <stop offset="0.22" stop-color="#8be7ff" stop-opacity="1" />
+    <stop offset="0.24" stop-color="#81e5ff" stop-opacity="1" />
+    <stop offset="0.26" stop-color="#78e3ff" stop-opacity="1" />
+    <stop offset="0.28" stop-color="#6ee2ff" stop-opacity="1" />
+    <stop offset="0.3" stop-color="#65e0ff" stop-opacity="1" />
+    <stop offset="0.32" stop-color="#5cdfff" stop-opacity="1" />
+    <stop offset="0.34" stop-color="#52ddff" stop-opacity="1" />
+    <stop offset="0.36" stop-color="#49dcff" stop-opacity="1" />
+    <stop offset="0.38" stop-color="#3fdaff" stop-opacity="1" />
+    <stop offset="0.4" stop-color="#36d9ff" stop-opacity="1" />
+    <stop offset="0.42" stop-color="#36d9ff" stop-opacity="0.968627" />
+    <stop offset="0.44" stop-color="#36d8ff" stop-opacity="0.933333" />
+    <stop offset="0.46" stop-color="#35d8ff" stop-opacity="0.901961" />
+    <stop offset="0.48" stop-color="#35d9ff" stop-opacity="0.866667" />
+    <stop offset="0.5" stop-color="#36d9ff" stop-opacity="0.835294" />
+    <stop offset="0.52" stop-color="#36d8ff" stop-opacity="0.8" />
+    <stop offset="0.54" stop-color="#35d8ff" stop-opacity="0.768627" />
+    <stop offset="0.56" stop-color="#35d9ff" stop-opacity="0.733333" />
+    <stop offset="0.58" stop-color="#35d9ff" stop-opacity="0.701961" />
+    <stop offset="0.6" stop-color="#36d8ff" stop-opacity="0.666667" />
+    <stop offset="0.62" stop-color="#36d9ff" stop-opacity="0.635294" />
+    <stop offset="0.64" stop-color="#35d9ff" stop-opacity="0.6" />
+    <stop offset="0.66" stop-color="#35d8ff" stop-opacity="0.568627" />
+    <stop offset="0.68" stop-color="#35daff" stop-opacity="0.533333" />
+    <stop offset="0.7" stop-color="#36d9ff" stop-opacity="0.498039" />
+    <stop offset="0.72" stop-color="#36d8ff" stop-opacity="0.466667" />
+    <stop offset="0.74" stop-color="#35daff" stop-opacity="0.431373" />
+    <stop offset="0.76" stop-color="#35daff" stop-opacity="0.4" />
+    <stop offset="0.78" stop-color="#34d9ff" stop-opacity="0.364706" />
+    <stop offset="0.8" stop-color="#36d8ff" stop-opacity="0.333333" />
+    <stop offset="0.82" stop-color="#36daff" stop-opacity="0.298039" />
+    <stop offset="0.84" stop-color="#35daff" stop-opacity="0.266667" />
+    <stop offset="0.86" stop-color="#34d8ff" stop-opacity="0.231373" />
+    <stop offset="0.88" stop-color="#32dcff" stop-opacity="0.2" />
+    <stop offset="0.9" stop-color="#37dbff" stop-opacity="0.164706" />
+    <stop offset="0.92" stop-color="#35daff" stop-opacity="0.133333" />
+    <stop offset="0.94" stop-color="#33e0ff" stop-opacity="0.0980392" />
+    <stop offset="0.96" stop-color="#2de1ff" stop-opacity="0.0666667" />
+    <stop offset="0.98" stop-color="#20dfff" stop-opacity="0.0313726" />
+    <stop offset="1" stop-color="#36d9ff" stop-opacity="0" />
+</radialGradient>
+<radialGradient gradientUnits="userSpaceOnUse" cx="163.956" cy="31.8699" r="19.584" fx="163.956" fy="31.8699" id="gradient10">
+    <stop offset="0" stop-color="#d6b56d" stop-opacity="0.549996" />
+    <stop offset="0.02" stop-color="#d4b56c" stop-opacity="0.537255" />
+    <stop offset="0.04" stop-color="#d5b56c" stop-opacity="0.52549" />
+    <stop offset="0.06" stop-color="#d6b56d" stop-opacity="0.513726" />
+    <stop offset="0.08" stop-color="#d4b46d" stop-opacity="0.505882" />
+    <stop offset="0.1" stop-color="#d5b46d" stop-opacity="0.494118" />
+    <stop offset="0.12" stop-color="#d6b46c" stop-opacity="0.482353" />
+    <stop offset="0.14" stop-color="#d7b56c" stop-opacity="0.470588" />
+    <stop offset="0.16" stop-color="#d4b36c" stop-opacity="0.462745" />
+    <stop offset="0.18" stop-color="#d5b56e" stop-opacity="0.447059" />
+    <stop offset="0.2" stop-color="#d4b46d" stop-opacity="0.439216" />
+    <stop offset="0.22" stop-color="#d5b46c" stop-opacity="0.427451" />
+    <stop offset="0.24" stop-color="#d6b46c" stop-opacity="0.415686" />
+    <stop offset="0.26" stop-color="#d5b56d" stop-opacity="0.403922" />
+    <stop offset="0.28" stop-color="#d4b36d" stop-opacity="0.396078" />
+    <stop offset="0.3" stop-color="#d5b46d" stop-opacity="0.384314" />
+    <stop offset="0.32" stop-color="#d4b46e" stop-opacity="0.372549" />
+    <stop offset="0.34" stop-color="#d5b46c" stop-opacity="0.360784" />
+    <stop offset="0.36" stop-color="#d4b56d" stop-opacity="0.34902" />
+    <stop offset="0.38" stop-color="#d5b56e" stop-opacity="0.337255" />
+    <stop offset="0.4" stop-color="#d5b36d" stop-opacity="0.329412" />
+    <stop offset="0.42" stop-color="#d6b36b" stop-opacity="0.317647" />
+    <stop offset="0.44" stop-color="#d5b46c" stop-opacity="0.305882" />
+    <stop offset="0.46" stop-color="#d3b26b" stop-opacity="0.298039" />
+    <stop offset="0.48" stop-color="#d5b26c" stop-opacity="0.286275" />
+    <stop offset="0.5" stop-color="#d3b36d" stop-opacity="0.27451" />
+    <stop offset="0.52" stop-color="#d5b36b" stop-opacity="0.262745" />
+    <stop offset="0.54" stop-color="#d3b36c" stop-opacity="0.25098" />
+    <stop offset="0.56" stop-color="#d5b46d" stop-opacity="0.239216" />
+    <stop offset="0.58" stop-color="#d4b16c" stop-opacity="0.231373" />
+    <stop offset="0.6" stop-color="#d6b26d" stop-opacity="0.219608" />
+    <stop offset="0.62" stop-color="#d4b26a" stop-opacity="0.207843" />
+    <stop offset="0.64" stop-color="#d6b36b" stop-opacity="0.196078" />
+    <stop offset="0.66" stop-color="#d5b56a" stop-opacity="0.188235" />
+    <stop offset="0.68" stop-color="#d6b46e" stop-opacity="0.172549" />
+    <stop offset="0.7" stop-color="#d5b06d" stop-opacity="0.164706" />
+    <stop offset="0.72" stop-color="#d1b169" stop-opacity="0.152941" />
+    <stop offset="0.74" stop-color="#d5b16a" stop-opacity="0.141176" />
+    <stop offset="0.76" stop-color="#d8b26c" stop-opacity="0.129412" />
+    <stop offset="0.78" stop-color="#d6b56b" stop-opacity="0.121569" />
+    <stop offset="0.8" stop-color="#d1b66d" stop-opacity="0.109804" />
+    <stop offset="0.82" stop-color="#d6b870" stop-opacity="0.0980392" />
+    <stop offset="0.84" stop-color="#d1ae68" stop-opacity="0.0862745" />
+    <stop offset="0.86" stop-color="#d7ae6b" stop-opacity="0.0745098" />
+    <stop offset="0.88" stop-color="#dfaf70" stop-opacity="0.0627451" />
+    <stop offset="0.9" stop-color="#c8b66d" stop-opacity="0.054902" />
+    <stop offset="0.92" stop-color="#d1b95d" stop-opacity="0.0431373" />
+    <stop offset="0.94" stop-color="#dfbf60" stop-opacity="0.0313726" />
+    <stop offset="0.96" stop-color="#d5aa55" stop-opacity="0.0235294" />
+    <stop offset="0.98" stop-color="#aaaa55" stop-opacity="0.0117647" />
+    <stop offset="1" stop-color="#d6b56d" stop-opacity="0" />
+</radialGradient>
+<radialGradient gradientUnits="userSpaceOnUse" cx="-163.375" cy="-34.7265" r="19.584" fx="-163.375" fy="-34.7265" id="gradient11">
+    <stop offset="0" stop-color="#d6b56d" stop-opacity="0.549996" />
+    <stop offset="0.02" stop-color="#d4b56c" stop-opacity="0.537255" />
+    <stop offset="0.04" stop-color="#d5b56c" stop-opacity="0.52549" />
+    <stop offset="0.06" stop-color="#d6b56d" stop-opacity="0.513726" />
+    <stop offset="0.08" stop-color="#d4b46d" stop-opacity="0.505882" />
+    <stop offset="0.1" stop-color="#d5b46d" stop-opacity="0.494118" />
+    <stop offset="0.12" stop-color="#d6b46c" stop-opacity="0.482353" />
+    <stop offset="0.14" stop-color="#d7b56c" stop-opacity="0.470588" />
+    <stop offset="0.16" stop-color="#d4b36c" stop-opacity="0.462745" />
+    <stop offset="0.18" stop-color="#d5b56e" stop-opacity="0.447059" />
+    <stop offset="0.2" stop-color="#d4b46d" stop-opacity="0.439216" />
+    <stop offset="0.22" stop-color="#d5b46c" stop-opacity="0.427451" />
+    <stop offset="0.24" stop-color="#d6b46c" stop-opacity="0.415686" />
+    <stop offset="0.26" stop-color="#d5b56d" stop-opacity="0.403922" />
+    <stop offset="0.28" stop-color="#d4b36d" stop-opacity="0.396078" />
+    <stop offset="0.3" stop-color="#d5b46d" stop-opacity="0.384314" />
+    <stop offset="0.32" stop-color="#d4b46e" stop-opacity="0.372549" />
+    <stop offset="0.34" stop-color="#d5b46c" stop-opacity="0.360784" />
+    <stop offset="0.36" stop-color="#d4b56d" stop-opacity="0.34902" />
+    <stop offset="0.38" stop-color="#d5b56e" stop-opacity="0.337255" />
+    <stop offset="0.4" stop-color="#d5b36d" stop-opacity="0.329412" />
+    <stop offset="0.42" stop-color="#d6b36b" stop-opacity="0.317647" />
+    <stop offset="0.44" stop-color="#d5b46c" stop-opacity="0.305882" />
+    <stop offset="0.46" stop-color="#d3b26b" stop-opacity="0.298039" />
+    <stop offset="0.48" stop-color="#d5b26c" stop-opacity="0.286275" />
+    <stop offset="0.5" stop-color="#d3b36d" stop-opacity="0.27451" />
+    <stop offset="0.52" stop-color="#d5b36b" stop-opacity="0.262745" />
+    <stop offset="0.54" stop-color="#d3b36c" stop-opacity="0.25098" />
+    <stop offset="0.56" stop-color="#d5b46d" stop-opacity="0.239216" />
+    <stop offset="0.58" stop-color="#d4b16c" stop-opacity="0.231373" />
+    <stop offset="0.6" stop-color="#d6b26d" stop-opacity="0.219608" />
+    <stop offset="0.62" stop-color="#d4b26a" stop-opacity="0.207843" />
+    <stop offset="0.64" stop-color="#d6b36b" stop-opacity="0.196078" />
+    <stop offset="0.66" stop-color="#d5b56a" stop-opacity="0.188235" />
+    <stop offset="0.68" stop-color="#d6b46e" stop-opacity="0.172549" />
+    <stop offset="0.7" stop-color="#d5b06d" stop-opacity="0.164706" />
+    <stop offset="0.72" stop-color="#d1b169" stop-opacity="0.152941" />
+    <stop offset="0.74" stop-color="#d5b16a" stop-opacity="0.141176" />
+    <stop offset="0.76" stop-color="#d8b26c" stop-opacity="0.129412" />
+    <stop offset="0.78" stop-color="#d6b56b" stop-opacity="0.121569" />
+    <stop offset="0.8" stop-color="#d1b66d" stop-opacity="0.109804" />
+    <stop offset="0.82" stop-color="#d6b870" stop-opacity="0.0980392" />
+    <stop offset="0.84" stop-color="#d1ae68" stop-opacity="0.0862745" />
+    <stop offset="0.86" stop-color="#d7ae6b" stop-opacity="0.0745098" />
+    <stop offset="0.88" stop-color="#dfaf70" stop-opacity="0.0627451" />
+    <stop offset="0.9" stop-color="#c8b66d" stop-opacity="0.054902" />
+    <stop offset="0.92" stop-color="#d1b95d" stop-opacity="0.0431373" />
+    <stop offset="0.94" stop-color="#dfbf60" stop-opacity="0.0313726" />
+    <stop offset="0.96" stop-color="#d5aa55" stop-opacity="0.0235294" />
+    <stop offset="0.98" stop-color="#aaaa55" stop-opacity="0.0117647" />
+    <stop offset="1" stop-color="#d6b56d" stop-opacity="0" />
+</radialGradient>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient1)" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="255"/>
+</g>
+
+<g fill="none" stroke="#087bce" stroke-opacity="0.850004" stroke-width="4.59" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="253.725"/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.549996" stroke-width="3.06" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="248.625"/>
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.700008" stroke-dasharray="1.2,6" stroke-dashoffset="0" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="235.875"/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="0,-228.735 0,-243.525 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="16.525,-236.318 16.9874,-242.932 " />
+<polyline fill="none" vector-effect="none" points="32.9694,-234.59 33.8921,-241.155 " />
+<polyline fill="none" vector-effect="none" points="49.2532,-231.718 50.6317,-238.203 " />
+<polyline fill="none" vector-effect="none" points="65.2971,-227.718 67.1246,-234.091 " />
+<polyline fill="none" vector-effect="none" points="81.0229,-222.608 83.2905,-228.839 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="93.0349,-208.96 99.0505,-222.471 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="111.215,-209.166 114.328,-215.02 " />
+<polyline fill="none" vector-effect="none" points="125.535,-200.898 129.049,-206.521 " />
+<polyline fill="none" vector-effect="none" points="139.243,-191.652 143.14,-197.016 " />
+<polyline fill="none" vector-effect="none" points="152.273,-181.472 156.535,-186.551 " />
+<polyline fill="none" vector-effect="none" points="164.561,-170.408 169.167,-175.177 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="169.983,-153.054 180.974,-162.95 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="186.676,-145.847 191.9,-149.929 " />
+<polyline fill="none" vector-effect="none" points="196.395,-132.47 201.891,-136.177 " />
+<polyline fill="none" vector-effect="none" points="205.157,-118.448 210.899,-121.763 " />
+<polyline fill="none" vector-effect="none" points="212.92,-103.848 218.879,-106.754 " />
+<polyline fill="none" vector-effect="none" points="219.645,-88.7424 225.792,-91.2261 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="217.54,-70.683 231.606,-75.2534 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="229.858,-57.3101 236.291,-58.914 " />
+<polyline fill="none" vector-effect="none" points="233.296,-41.1364 239.825,-42.2877 " />
+<polyline fill="none" vector-effect="none" points="235.597,-24.7623 242.191,-25.4553 " />
+<polyline fill="none" vector-effect="none" points="236.751,-8.26752 243.377,-8.4989 " />
+<polyline fill="none" vector-effect="none" points="236.751,8.26752 243.377,8.4989 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="227.482,23.9093 242.191,25.4553 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="233.296,41.1364 239.825,42.2877 " />
+<polyline fill="none" vector-effect="none" points="229.858,57.3101 236.291,58.914 " />
+<polyline fill="none" vector-effect="none" points="225.301,73.2046 231.606,75.2534 " />
+<polyline fill="none" vector-effect="none" points="219.645,88.7424 225.792,91.2261 " />
+<polyline fill="none" vector-effect="none" points="212.92,103.848 218.879,106.754 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="198.09,114.367 210.899,121.762 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="196.395,132.47 201.891,136.177 " />
+<polyline fill="none" vector-effect="none" points="186.676,145.847 191.9,149.929 " />
+<polyline fill="none" vector-effect="none" points="176.047,158.514 180.974,162.95 " />
+<polyline fill="none" vector-effect="none" points="164.561,170.408 169.167,175.177 " />
+<polyline fill="none" vector-effect="none" points="152.273,181.472 156.535,186.551 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="134.447,185.051 143.14,197.016 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="125.535,200.898 129.049,206.521 " />
+<polyline fill="none" vector-effect="none" points="111.215,209.166 114.328,215.02 " />
+<polyline fill="none" vector-effect="none" points="96.3539,216.414 99.0505,222.471 " />
+<polyline fill="none" vector-effect="none" points="81.0229,222.608 83.2905,228.839 " />
+<polyline fill="none" vector-effect="none" points="65.2971,227.718 67.1246,234.091 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="47.5567,223.737 50.6317,238.203 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="32.9694,234.59 33.8921,241.155 " />
+<polyline fill="none" vector-effect="none" points="16.525,236.318 16.9874,242.932 " />
+<polyline fill="none" vector-effect="none" points="2.90113e-14,236.895 2.98232e-14,243.525 " />
+<polyline fill="none" vector-effect="none" points="-16.525,236.318 -16.9874,242.932 " />
+<polyline fill="none" vector-effect="none" points="-32.9694,234.59 -33.8921,241.155 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-47.5567,223.737 -50.6317,238.203 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-65.2971,227.718 -67.1246,234.091 " />
+<polyline fill="none" vector-effect="none" points="-81.0229,222.608 -83.2905,228.839 " />
+<polyline fill="none" vector-effect="none" points="-96.3539,216.414 -99.0505,222.471 " />
+<polyline fill="none" vector-effect="none" points="-111.215,209.166 -114.328,215.02 " />
+<polyline fill="none" vector-effect="none" points="-125.535,200.898 -129.049,206.521 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-134.447,185.051 -143.14,197.016 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-152.273,181.472 -156.535,186.551 " />
+<polyline fill="none" vector-effect="none" points="-164.561,170.408 -169.167,175.177 " />
+<polyline fill="none" vector-effect="none" points="-176.047,158.514 -180.974,162.95 " />
+<polyline fill="none" vector-effect="none" points="-186.676,145.847 -191.9,149.929 " />
+<polyline fill="none" vector-effect="none" points="-196.395,132.47 -201.891,136.177 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-198.09,114.368 -210.899,121.763 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-212.92,103.848 -218.879,106.754 " />
+<polyline fill="none" vector-effect="none" points="-219.645,88.7424 -225.792,91.2261 " />
+<polyline fill="none" vector-effect="none" points="-225.301,73.2046 -231.606,75.2534 " />
+<polyline fill="none" vector-effect="none" points="-229.858,57.3101 -236.291,58.914 " />
+<polyline fill="none" vector-effect="none" points="-233.296,41.1364 -239.825,42.2877 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-227.482,23.9093 -242.191,25.4553 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-236.751,8.26752 -243.377,8.4989 " />
+<polyline fill="none" vector-effect="none" points="-236.751,-8.26752 -243.377,-8.4989 " />
+<polyline fill="none" vector-effect="none" points="-235.597,-24.7623 -242.191,-25.4553 " />
+<polyline fill="none" vector-effect="none" points="-233.296,-41.1364 -239.825,-42.2877 " />
+<polyline fill="none" vector-effect="none" points="-229.858,-57.3101 -236.291,-58.914 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-217.54,-70.683 -231.606,-75.2534 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-219.645,-88.7424 -225.792,-91.2261 " />
+<polyline fill="none" vector-effect="none" points="-212.92,-103.848 -218.879,-106.754 " />
+<polyline fill="none" vector-effect="none" points="-205.157,-118.448 -210.899,-121.763 " />
+<polyline fill="none" vector-effect="none" points="-196.395,-132.47 -201.891,-136.177 " />
+<polyline fill="none" vector-effect="none" points="-186.676,-145.847 -191.9,-149.929 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-169.983,-153.054 -180.974,-162.95 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-164.561,-170.408 -169.167,-175.177 " />
+<polyline fill="none" vector-effect="none" points="-152.273,-181.472 -156.535,-186.551 " />
+<polyline fill="none" vector-effect="none" points="-139.243,-191.652 -143.14,-197.016 " />
+<polyline fill="none" vector-effect="none" points="-125.535,-200.898 -129.049,-206.521 " />
+<polyline fill="none" vector-effect="none" points="-111.215,-209.166 -114.328,-215.02 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-93.0349,-208.96 -99.0505,-222.471 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.900008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-81.0229,-222.608 -83.2905,-228.839 " />
+<polyline fill="none" vector-effect="none" points="-65.2971,-227.718 -67.1246,-234.091 " />
+<polyline fill="none" vector-effect="none" points="-49.2532,-231.718 -50.6317,-238.203 " />
+<polyline fill="none" vector-effect="none" points="-32.9694,-234.59 -33.8921,-241.155 " />
+<polyline fill="none" vector-effect="none" points="-16.525,-236.318 -16.9874,-242.932 " />
+</g>
+
+<g fill="none" stroke="#d6b56d" stroke-opacity="0.949996" stroke-width="3.06" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="0,-218.382 0,-246.585 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.349996" stroke-width="1.53" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="204"/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.900008" stroke-width="13.26" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M203.511,14.2402 C203.835,9.53556 204,4.78704 204,0 C204,-112.666 112.666,-204 0,-204 C-2.39445,-204 -4.77927,-203.959 -7.15378,-203.877 "/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.900008" stroke-width="7.65" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M108.131,173.017 C152.265,145.376 185.066,101.317 197.979,49.3978 "/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.900008" stroke-width="14.79" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M-169.135,114.095 C-132.472,168.339 -70.4004,204 0,204 C22.0339,204 43.2518,200.507 63.1303,194.044 "/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.900008" stroke-width="6.63" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M-200.929,-35.4593 C-202.948,-23.9431 -204,-12.0945 -204,0 C-204,32.0986 -196.587,62.4656 -183.379,89.4824 "/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.900008" stroke-width="11.22" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M-49.4528,-197.965 C-117.781,-180.951 -172.486,-129.489 -194.058,-63.088 "/>
+</g>
+
+<g fill="none" stroke="#102a46" stroke-opacity="0.700008" stroke-width="26.775" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="167.025"/>
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.749996" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="180.412"/>
+<circle cx="0" cy="0" r="153.638"/>
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.549996" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="78.8269,-136.532 88.1981,-152.764 " />
+<polyline fill="none" vector-effect="none" points="101.338,-120.77 113.385,-135.127 " />
+<polyline fill="none" vector-effect="none" points="136.532,-78.8269 152.764,-88.1981 " />
+<polyline fill="none" vector-effect="none" points="148.146,-53.9208 165.758,-60.3311 " />
+<polyline fill="none" vector-effect="none" points="157.654,-9.65351e-15 176.396,-1.08012e-14 " />
+<polyline fill="none" vector-effect="none" points="155.259,27.3763 173.716,30.6309 " />
+<polyline fill="none" vector-effect="none" points="136.532,78.8269 152.764,88.1981 " />
+<polyline fill="none" vector-effect="none" points="120.77,101.338 135.127,113.385 " />
+<polyline fill="none" vector-effect="none" points="78.8269,136.532 88.1981,152.764 " />
+<polyline fill="none" vector-effect="none" points="53.9208,148.146 60.3311,165.758 " />
+<polyline fill="none" vector-effect="none" points="1.9307e-14,157.654 2.16023e-14,176.396 " />
+<polyline fill="none" vector-effect="none" points="-27.3763,155.259 -30.6309,173.716 " />
+<polyline fill="none" vector-effect="none" points="-78.8269,136.532 -88.1981,152.764 " />
+<polyline fill="none" vector-effect="none" points="-101.338,120.77 -113.385,135.127 " />
+<polyline fill="none" vector-effect="none" points="-136.532,78.8269 -152.764,88.1981 " />
+<polyline fill="none" vector-effect="none" points="-148.146,53.9208 -165.758,60.3311 " />
+<polyline fill="none" vector-effect="none" points="-157.654,2.89605e-14 -176.396,3.24035e-14 " />
+<polyline fill="none" vector-effect="none" points="-155.259,-27.3763 -173.716,-30.6309 " />
+<polyline fill="none" vector-effect="none" points="-136.532,-78.8269 -152.764,-88.1981 " />
+<polyline fill="none" vector-effect="none" points="-120.77,-101.338 -135.127,-113.385 " />
+<polyline fill="none" vector-effect="none" points="-78.8269,-136.532 -88.1981,-152.764 " />
+<polyline fill="none" vector-effect="none" points="-53.9208,-148.146 -60.3311,-165.758 " />
+<polyline fill="none" vector-effect="none" points="-3.8614e-14,-157.654 -4.32046e-14,-176.396 " />
+<polyline fill="none" vector-effect="none" points="27.3763,-155.259 30.6309,-173.716 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.8" stroke-width="17.85" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M165.41,-23.3204 C159.283,-67.177 136.126,-105.577 102.836,-131.623 "/>
+<path vector-effect="none" fill-rule="evenodd" d="M-34.7603,163.403 C-23.5476,165.776 -11.9196,167.025 0,167.025 C15.9975,167.025 31.4697,164.776 46.1177,160.577 "/>
+<path vector-effect="none" fill-rule="evenodd" d="M-135.135,-98.1828 C-155.192,-70.6238 -167.025,-36.6937 -167.025,0 C-167.025,26.2807 -160.955,51.1437 -150.141,73.2637 "/>
+</g>
+
+<g fill="none" stroke="#f0d69a" stroke-opacity="0.8" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M-49.8141,-173.447 C-97.1863,-159.867 -136.577,-127.404 -159.321,-84.7253 "/>
+</g>
+
+<g fill="none" stroke="#8f672b" stroke-opacity="0.700008" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M42.4212,147.706 C87.9949,134.641 124.895,101.055 142.481,57.587 "/>
+</g>
+
+<g fill="url(#gradient2)" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="111.762" cy="-124.124" r="15.912"/>
+</g>
+
+<g fill="none" stroke="#8f672b" stroke-opacity="0.700008" stroke-width="1.785" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#b0edff" fill-opacity="0.949996" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="111.762" cy="-124.124" r="6.12"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient3)" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="163.956" cy="31.8699" r="15.912"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#b0edff" fill-opacity="0.949996" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="163.956" cy="31.8699" r="6.12"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient4)" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="48.8334" cy="159.727" r="15.912"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#b0edff" fill-opacity="0.949996" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="48.8334" cy="159.727" r="6.12"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient5)" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="-107.362" cy="127.949" r="15.912"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#b0edff" fill-opacity="0.949996" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="-107.362" cy="127.949" r="6.12"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient6)" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="-163.375" cy="-34.7265" r="15.912"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#b0edff" fill-opacity="0.949996" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="-163.375" cy="-34.7265" r="6.12"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient7)" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="-57.1259" cy="-156.952" r="15.912"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#b0edff" fill-opacity="0.949996" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="-57.1259" cy="-156.952" r="6.12"/>
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="141.525"/>
+</g>
+
+<g fill="#d6b56d" fill-opacity="0.900008" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="0,-133.875 -4.66361,-143.744 4.66361,-143.744 " />
+<polygon fill-rule="evenodd" vector-effect="none" points="110.987,74.8619 121.777,76.5145 116.562,84.2471 " />
+<polygon fill-rule="evenodd" vector-effect="none" points="-113.532,70.9429 -119.431,80.1279 -124.373,72.2179 " />
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.300008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="122.4"/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.900008" stroke-width="5.916" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M21.3138,120.551 C78.7529,110.465 122.4,60.3296 122.4,0 C122.4,-22.3032 116.435,-43.2132 106.013,-61.2215 "/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.900008" stroke-width="3.6975" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M-119.738,25.5094 C-112.449,59.8893 -90.7286,88.9382 -61.2148,106.016 "/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.900008" stroke-width="8.1345" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M0,-122.4 C-52.8849,-122.4 -97.9363,-88.8604 -115.044,-41.8916 "/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.900008" stroke-width="4.284" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M-35.3642,-97.0614 C-74.9846,-82.6221 -103.275,-44.6149 -103.275,0 C-103.275,6.13411 -102.74,12.1433 -101.715,17.9835 "/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.900008" stroke-width="6.426" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M35.3642,97.0614 C74.9846,82.6221 103.275,44.6149 103.275,0 C103.275,-31.7594 88.9391,-60.1704 66.3854,-79.1151 "/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.850004" stroke-width="4.08" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="82.875"/>
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.700008" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="74.46"/>
+</g>
+
+<g fill="none" stroke="#496b86" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="0,-85.935 0,-91.035 " />
+<polyline fill="none" vector-effect="none" points="14.9225,-84.6295 15.4095,-87.3918 " />
+<polyline fill="none" vector-effect="none" points="29.3915,-80.7525 30.3509,-83.3883 " />
+<polyline fill="none" vector-effect="none" points="42.9675,-74.4219 45.5175,-78.8386 " />
+<polyline fill="none" vector-effect="none" points="55.238,-65.83 57.041,-67.9788 " />
+<polyline fill="none" vector-effect="none" points="65.83,-55.238 67.9788,-57.041 " />
+<polyline fill="none" vector-effect="none" points="74.4219,-42.9675 78.8386,-45.5175 " />
+<polyline fill="none" vector-effect="none" points="80.7525,-29.3915 83.3883,-30.3509 " />
+<polyline fill="none" vector-effect="none" points="84.6295,-14.9225 87.3918,-15.4095 " />
+<polyline fill="none" vector-effect="none" points="85.935,-5.262e-15 91.035,-5.57429e-15 " />
+<polyline fill="none" vector-effect="none" points="84.6295,14.9225 87.3918,15.4095 " />
+<polyline fill="none" vector-effect="none" points="80.7525,29.3915 83.3883,30.3509 " />
+<polyline fill="none" vector-effect="none" points="74.4219,42.9675 78.8386,45.5175 " />
+<polyline fill="none" vector-effect="none" points="65.83,55.238 67.9788,57.041 " />
+<polyline fill="none" vector-effect="none" points="55.238,65.83 57.041,67.9788 " />
+<polyline fill="none" vector-effect="none" points="42.9675,74.4219 45.5175,78.8386 " />
+<polyline fill="none" vector-effect="none" points="29.3915,80.7525 30.3509,83.3883 " />
+<polyline fill="none" vector-effect="none" points="14.9225,84.6295 15.4095,87.3918 " />
+<polyline fill="none" vector-effect="none" points="1.0524e-14,85.935 1.11486e-14,91.035 " />
+<polyline fill="none" vector-effect="none" points="-14.9225,84.6295 -15.4095,87.3918 " />
+<polyline fill="none" vector-effect="none" points="-29.3915,80.7525 -30.3509,83.3883 " />
+<polyline fill="none" vector-effect="none" points="-42.9675,74.4219 -45.5175,78.8386 " />
+<polyline fill="none" vector-effect="none" points="-55.238,65.83 -57.041,67.9788 " />
+<polyline fill="none" vector-effect="none" points="-65.83,55.238 -67.9788,57.041 " />
+<polyline fill="none" vector-effect="none" points="-74.4219,42.9675 -78.8386,45.5175 " />
+<polyline fill="none" vector-effect="none" points="-80.7525,29.3915 -83.3883,30.3509 " />
+<polyline fill="none" vector-effect="none" points="-84.6295,14.9225 -87.3918,15.4095 " />
+<polyline fill="none" vector-effect="none" points="-85.935,1.5786e-14 -91.035,1.67229e-14 " />
+<polyline fill="none" vector-effect="none" points="-84.6295,-14.9225 -87.3918,-15.4095 " />
+<polyline fill="none" vector-effect="none" points="-80.7525,-29.3915 -83.3883,-30.3509 " />
+<polyline fill="none" vector-effect="none" points="-74.4219,-42.9675 -78.8386,-45.5175 " />
+<polyline fill="none" vector-effect="none" points="-65.83,-55.238 -67.9788,-57.041 " />
+<polyline fill="none" vector-effect="none" points="-55.238,-65.83 -57.041,-67.9788 " />
+<polyline fill="none" vector-effect="none" points="-42.9675,-74.4219 -45.5175,-78.8386 " />
+<polyline fill="none" vector-effect="none" points="-29.3915,-80.7525 -30.3509,-83.3883 " />
+<polyline fill="none" vector-effect="none" points="-14.9225,-84.6295 -15.4095,-87.3918 " />
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.450004" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="23.6398,-72.7558 39.3997,-121.26 " />
+</g>
+
+<g fill="#36d9ff" fill-opacity="0.850004" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="39.3997" cy="-121.26" r="2.805"/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.450004" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="76.0809,-7.99643 116.657,-12.2612 " />
+</g>
+
+<g fill="#36d9ff" fill-opacity="0.850004" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="116.657" cy="-12.2612" r="2.805"/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.450004" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="38.25,66.2509 66.3,114.835 " />
+</g>
+
+<g fill="#36d9ff" fill-opacity="0.850004" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="66.3" cy="114.835" r="2.805"/>
+</g>
+
+<g fill="#a7ecff" fill-opacity="0.8" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="78.6772" cy="-93.7638" r="2.55"/>
+</g>
+
+<g fill="#a7ecff" fill-opacity="0.8" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="-51.7285" cy="110.932" r="2.04"/>
+</g>
+
+<g fill="#a7ecff" fill-opacity="0.8" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="97.0468" cy="35.3221" r="2.295"/>
+</g>
+
+<g fill="#a7ecff" fill-opacity="0.8" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="-101.706" cy="-17.9335" r="1.785"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient8)" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="160.65"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient9)" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="52.275"/>
+</g>
+
+<g fill="none" stroke="#36d9ff" stroke-opacity="0.900008" stroke-width="1.53" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="34.425"/>
+</g>
+
+<g fill="#f2f8ff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="17.85"/>
+</g>
+
+<g fill="none" stroke="#8f672b" stroke-opacity="0.949996" stroke-width="8.0325" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M108.131,173.017 C152.265,145.376 185.066,101.317 197.979,49.3978 "/>
+</g>
+
+<g fill="none" stroke="#d6b56d" stroke-opacity="1" stroke-width="5.7834" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M108.131,173.017 C152.265,145.376 185.066,101.317 197.979,49.3978 "/>
+</g>
+
+<g fill="none" stroke="#f0d69a" stroke-opacity="0.900008" stroke-width="1.76715" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M153.276,136.804 C172.369,115.427 187.057,90.0304 195.912,62.0414 "/>
+</g>
+
+<g fill="none" stroke="#8f672b" stroke-opacity="0.949996" stroke-width="6.9615" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M-200.929,-35.4593 C-202.948,-23.9431 -204,-12.0945 -204,0 C-204,32.0986 -196.587,62.4656 -183.379,89.4824 "/>
+</g>
+
+<g fill="none" stroke="#d6b56d" stroke-opacity="1" stroke-width="5.01228" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M-200.929,-35.4593 C-202.948,-23.9431 -204,-12.0945 -204,0 C-204,32.0986 -196.587,62.4656 -183.379,89.4824 "/>
+</g>
+
+<g fill="none" stroke="#f0d69a" stroke-opacity="0.900008" stroke-width="1.53153" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M-204.913,11.9124 C-203.523,36.208 -197.907,59.3717 -188.789,80.68 "/>
+</g>
+
+<g fill="none" stroke="#d6b56d" stroke-opacity="0.949996" stroke-width="8.94795" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M0,-122.4 C-52.8849,-122.4 -97.9363,-88.8604 -115.044,-41.8916 "/>
+</g>
+
+<g fill="url(#gradient10)" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="163.956" cy="31.8699" r="19.584"/>
+</g>
+
+<g fill="none" stroke="#d6b56d" stroke-opacity="0.949996" stroke-width="8.94795" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#f0d69a" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="163.956" cy="31.8699" r="7.038"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient11)" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="-163.375" cy="-34.7265" r="19.584"/>
+</g>
+
+<g fill="none" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#f0d69a" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,256,256)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="-163.375" cy="-34.7265" r="7.038"/>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+</svg>

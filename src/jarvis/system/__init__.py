@@ -1,0 +1,1 @@
+"""reading facts about this computer (no qt here)."""
