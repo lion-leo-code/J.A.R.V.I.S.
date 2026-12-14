@@ -1,0 +1,60 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# secrets and credentials - never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+client_secret*.json
+token.json
+token.pickle
+secrets/
+
+# local user data (conversations, memory, settings)
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+logs/
+*.log
+backups/
+
+# models and large downloads
+*.gguf
+*.safetensors
+*.bin
+models/
+
+# build and packaging
+build/
+dist/
+*.spec
+*.exe
+*.msi
+
+# private captures
+screenshots/
+*.private.*
+
+# ide and os clutter
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
